@@ -1,7 +1,19 @@
+To make sure everything works as expected these steps are to be followed before releasing a new version:
+
+### Update
+
+Prior to trying the new version make sure you have the old one installed (you can usually get it from https://addons.mozilla.org/en-US/firefox/addon/duckduckgo-for-firefox/).
+
+After updating the new extension should preserve the options set before (e.g. DuckDuckGo should be the default).
+
+### Installation
+
 Install the extension from
 https://github.com/duckduckgo/firefox-zeroclickinfo/blob/master/build/ddg_for_firefox.xpi?raw=true
 
-After installation:
+
+### After installation
+
 - The autocomplete should be avaiable in the Awesome bar 
   - test by typing 'speed of light' to the location bar
 
@@ -37,7 +49,7 @@ Popup:
 - clicking on bang buttons should add bangs to the query
 
 
-On uninstall:
+### On uninstall
 
 - the extension should clean up the search engine
   - both the top right search and the location bar search should point
