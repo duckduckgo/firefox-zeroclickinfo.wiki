@@ -25,7 +25,7 @@ https://github.com/duckduckgo/firefox-zeroclickinfo/blob/master/build/ddg_for_fi
 
 - Answers should be available in Google/Bing
   - it should be visible at
-    https://encrypted.google.com/search?hl=en&q=Gabriel%20jWeinberg
+    https://encrypted.google.com/search?hl=en&q=Gabriel%20Weinberg
 
 - Context menu answers should be available 
   - test by highlighting any meaningful term and use right click. The
