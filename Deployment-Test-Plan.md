@@ -1,11 +1,5 @@
 To make sure everything works as expected these steps are to be followed before releasing a new version:
 
-### Update
-
-Prior to trying the new version make sure you have the old one installed (you can usually get it from https://addons.mozilla.org/en-US/firefox/addon/duckduckgo-for-firefox/).
-
-After updating the new extension should preserve the options set before (e.g. DuckDuckGo should be the default).
-
 ### Installation
 
 Install the extension from
@@ -22,10 +16,6 @@ https://github.com/duckduckgo/firefox-zeroclickinfo/blob/master/build/ddg_for_fi
   - any search from the location/awesome bar should lead to DuckDuckGo
 
 - There should be a popup button in the top right corner with DDG icon
-
-- Answers should be available in Google/Bing
-  - it should be visible at
-    https://encrypted.google.com/search?hl=en&q=Gabriel%20Weinberg
 
 - Context menu answers should be available 
   - test by highlighting any meaningful term and use right click. The
